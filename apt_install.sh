@@ -22,6 +22,7 @@ apt install python3-venv -y
 apt install konsole -y
 apt install make
 apt install mtpaint -y
+apt install nmap -y
 apt install net-tools
 apt install nfs-common -y
 apt install onedrive -y
