@@ -3,6 +3,7 @@
 apt update
 
 apt install bat -y
+apt install bubblewrap -y
 apt install curl -y
 apt install direnv
 apt install eza
