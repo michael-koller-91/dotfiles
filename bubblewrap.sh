@@ -31,7 +31,6 @@ exec bwrap \
     --ro-bind /usr/lib /usr/lib \
     --ro-bind /etc/resolv.conf /etc/resolv.conf \
     --ro-bind /etc/ssl/certs /etc/ssl/certs \
-    --ro-bind /home/miko/.opencode/bin/opencode /home/miko/.opencode/bin/opencode \
     --bind "$workdir" "$workdir" \
     "$@"
 #    --ro-bind "$HOME/.config" "$HOME/.config" \
